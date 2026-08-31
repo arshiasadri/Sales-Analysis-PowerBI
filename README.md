@@ -4,25 +4,27 @@
 
 This project is an interactive **Sales Analysis Dashboard** developed using **Microsoft Power BI**.
 
-The goal of this project is to transform raw sales data into meaningful business insights and provide an interactive dashboard for analyzing sales performance, revenue, profit, products, categories, and geographical performance.
+The purpose of this project is to transform raw sales data into meaningful business insights and provide an interactive dashboard for analyzing sales performance, profitability, products, categories, and cities.
 
 ---
 
 ## 🎯 Project Objectives
 
+The main objectives of this project are:
+
 * Analyze overall sales performance
-* Monitor revenue and profit
-* Identify the best-performing products and categories
+* Monitor sales and profit
+* Identify high-performing products and categories
 * Analyze sales trends over time
-* Compare sales performance across cities
-* Provide interactive filtering capabilities
-* Build a clean and professional business dashboard
+* Compare sales performance across different cities
+* Create interactive filters for business analysis
+* Build a clean and professional Power BI dashboard
 
 ---
 
 ## 🛠️ Tools & Technologies
 
-* **Power BI**
+* **Microsoft Power BI**
 * **Power Query**
 * **DAX**
 * **Data Modeling**
@@ -30,105 +32,110 @@ The goal of this project is to transform raw sales data into meaningful business
 
 ---
 
-## 🗂️ Data Preparation
+## 🧹 Data Preparation
 
-The raw sales data was prepared using **Power Query**.
+The raw sales data was prepared and transformed using **Power Query**.
 
-The main data-cleaning and transformation steps included:
+The main data preparation steps included:
 
-* Checking for duplicate records
-* Handling data types
-* Preparing date-related fields
-* Creating **Year** and **Month** columns
-* Creating **Month Number** for correct month sorting
-* Preparing data for analysis and visualization
+* Checking and removing duplicate records
+* Reviewing and correcting data types
+* Preparing date-related information
+* Creating Year and Month columns
+* Creating Month Number for correct chronological sorting
+* Preparing the data model for analysis
 
 ---
 
-## 🔗 Data Model
+## 📅 Date Table
 
-A relational data model was created to organize the sales data efficiently.
+A dedicated Date table was created to support time-based analysis.
 
-The model includes a dedicated **Date table** with:
+The Date table includes:
 
 * Year
 * Month
 * Month Number
 
-The Date table is connected to the sales data to enable accurate time-based analysis.
+The **Month Number** column was used to correctly sort months chronologically instead of alphabetically.
+
+---
+
+## 🔗 Data Modeling
+
+Relationships were created between the relevant tables to build an effective data model.
+
+The data model allows the dashboard visuals and filters to interact dynamically with the sales data.
 
 ---
 
 ## 📈 Dashboard Features
 
-The dashboard provides several interactive analytical components, including:
+The dashboard provides several analytical views for understanding sales and profitability.
 
 ### Sales Analysis
 
+The dashboard includes:
+
 * Sales by Category
-* Sales performance analysis
-* Monthly sales trends
+* Monthly Sales Trend
+* Product performance analysis
+* City-level sales analysis
 
 ### Profit Analysis
 
+The dashboard also provides:
+
 * Profit Analysis
-* Comparison of profitability across different categories/products
+* Profitability comparison across categories
+* Performance analysis based on sales and profit
 
-### Interactive Filters
+---
 
-Users can dynamically filter the dashboard using:
+## 🎛️ Interactive Filters
+
+The dashboard contains interactive slicers that allow users to explore the data dynamically.
+
+Available filters include:
 
 * 📅 Date Slicer
 * 🌎 City Slicer
 * 📦 Product Slicer
 * 🏷️ Category Slicer
 
-All visualizations update dynamically based on the selected filters.
+When a filter is selected, the dashboard visuals update automatically based on the selected criteria.
 
 ---
 
-## 📊 Key Visualizations
+## 📊 Key Business Questions
 
-The dashboard contains visualizations designed to answer questions such as:
+This dashboard can help answer questions such as:
 
 * How are sales changing over time?
-* Which categories generate the most sales?
+* Which categories generate the highest sales?
 * Which products perform better?
-* Which cities have higher sales?
-* How does profit change across categories?
-* What happens to the dashboard when different filters are applied?
+* Which cities have stronger sales performance?
+* How does profitability vary between categories?
+* How does sales performance change when different filters are applied?
 
 ---
 
 ## 🖥️ Dashboard Preview
 
-### Main Dashboard
+A preview image of the Power BI dashboard is included directly in this repository.
 
-> Add a screenshot of your Power BI dashboard here.
-
-```text
-📊 Sales Dashboard
-│
-├── Sales by Category
-├── Profit Analysis
-├── Monthly Sales Trend
-├── Date Slicer
-├── City Slicer
-├── Product Slicer
-└── Category Slicer
-```
+![Sales Analysis Dashboard](dashboard.png)
 
 ---
 
 ## 📁 Project Structure
 
 ```text
-Sales-Dashboard-PowerBI/
+Sales-Analysis-PowerBI/
 │
 ├── Sales Dashboard.pbix
-├── README.md
-└── screenshots/
-    └── dashboard.png
+├── dashboard.png
+└── README.md
 ```
 
 ---
@@ -143,27 +150,28 @@ This project demonstrates practical experience with:
 * Data Modeling
 * DAX
 * Date Tables
-* Relationships
-* Interactive Slicers
-* Business Intelligence
+* Table Relationships
 * Data Visualization
+* Interactive Slicers
 * Dashboard Design
-* Sales & Profit Analysis
+* Sales Analysis
+* Profit Analysis
+* Business Intelligence
 
 ---
 
 ## 🚀 Future Improvements
 
-Possible improvements for future versions:
+Future versions of this dashboard could include:
 
-* Add KPI cards for Total Revenue, Total Orders, Total Quantity, and Total Profit
-* Add Year-over-Year analysis
-* Add Top 10 Products analysis
-* Add regional performance analysis
-* Add drill-through pages
-* Add tooltip pages
-* Improve dashboard design and UX
-* Add more advanced DAX measures
+* KPI cards for Total Revenue, Total Orders, Total Quantity, and Total Profit
+* Year-over-Year (YoY) analysis
+* Top 10 Products analysis
+* Regional performance analysis
+* Drill-through pages
+* Custom tooltip pages
+* More advanced DAX measures
+* Additional business performance indicators
 
 ---
 
@@ -173,8 +181,9 @@ Possible improvements for future versions:
 
 Computer Science Student | Aspiring Data Analyst
 
-🔗 GitHub:
-https://github.com/arshiasadri
+### GitHub
+
+[github.com/arshiasadri](https://github.com/arshiasadri)
 
 ---
 
