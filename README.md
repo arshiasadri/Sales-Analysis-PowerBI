@@ -124,7 +124,7 @@ This dashboard can help answer questions such as:
 
 A preview image of the Power BI dashboard is included directly in this repository.
 
-![Sales Analysis Dashboard](dashboard.png)
+![Sales Analysis Dashboard](Sales-Dashboard.png)
 
 ---
 
@@ -134,7 +134,7 @@ A preview image of the Power BI dashboard is included directly in this repositor
 Sales-Analysis-PowerBI/
 │
 ├── Sales Dashboard.pbix
-├── dashboard.png
+├── Sales-Dashboard.png
 └── README.md
 ```
 
